@@ -1,0 +1,8 @@
+{
+  "website": "https://mvxvest.io",
+  "description": "Claim keys of mvxvest, the open-source vesting contract on MultiversX. Each key belongs to one vesting: whoever holds it claims the tokens as they vest.",
+  "social": {
+    "github": "https://github.com/foxsyai/mvxvest"
+  },
+  "status": "active"
+}
