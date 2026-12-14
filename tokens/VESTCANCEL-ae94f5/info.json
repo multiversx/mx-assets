@@ -1,0 +1,8 @@
+{
+  "website": "https://mvxvest.io",
+  "description": "Cancel keys of mvxvest, the open-source vesting contract on MultiversX. Each key belongs to one cancelable vesting: whoever holds it can cancel the vesting and receive the part not vested yet.",
+  "social": {
+    "github": "https://github.com/foxsyai/mvxvest"
+  },
+  "status": "active"
+}
