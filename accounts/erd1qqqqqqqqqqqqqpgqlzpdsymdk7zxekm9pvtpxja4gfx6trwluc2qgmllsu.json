@@ -1,0 +1,13 @@
+{
+  "name": "mvxvest",
+  "description": "mvxvest, the open-source vesting contract on MultiversX. Each vesting has a claim key (VESTKEY-f56bea) and, when cancelable, a cancel key (VESTCANCEL-ae94f5).",
+  "social": {
+    "website": "https://mvxvest.io",
+    "github": "https://github.com/foxsyai/mvxvest"
+  },
+  "tags": [
+    "mvxvest",
+    "vesting"
+  ],
+  "icon": "mvxvest"
+}

@@ -1,6 +1,6 @@
 {
    "website":"https://foxsy.ai",
-   "description":"🦊 🦿 ⚽️ 🥅 🌎 🏆 Basically a dog wif brainz & 𝕏 appeal. Also AI, robotics & web3.",
+   "description":"🦊 ⚽️ 🤖 🏆 The evolution engine for robotics. Autonomous soccer, competition data and AI that gets smarter with every match.",
    "ledgerSignature":"3044022069bed6de3f3aa211c7d1d1fe93ffba124ccefa554ccc93be9c36d85d4a857fe102205ac9e79fe6df65ff1d834127cd68eac19f67533d5c957800ca5e8d31581e9741",
    "status":"active",
    "social":{
@@ -17,6 +17,7 @@
       "erd1qqqqqqqqqqqqqpgq27hwaxqf2gh2r7xqmldlvla6mjzc78lp98nqvuzq39":"Foxsy AI Advisors",
       "erd1qqqqqqqqqqqqqpgqz4v88tqd6j3ntxafg5ynyy8028vaf53rx0kqf5gnre":"Foxsy AI Community",
       "erd1qqqqqqqqqqqqqpgq3evw5eguak04xwqkkdwdsxynd4s2e32h0jasyh7958":"Foxsy AI Liquidity",
-      "erd1qqqqqqqqqqqqqpgqsm05k6e468xu065p2u46f938k2ee6l7nqvfq6xnmdh":"Foxsy AI Ecosystem"
+      "erd1qqqqqqqqqqqqqpgqsm05k6e468xu065p2u46f938k2ee6l7nqvfq6xnmdh":"Foxsy AI Ecosystem",
+      "erd1qqqqqqqqqqqqqpgqlzpdsymdk7zxekm9pvtpxja4gfx6trwluc2qgmllsu":"Foxsy AI Vesting"
    }
 }
