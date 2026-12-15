@@ -1,8 +1,8 @@
 {
-    "website": "https://mvxtrade.app/app/emergence",
     "description": "MVXGold — A limited-supply digital asset issued exclusively by the Emergence smart contract, designed as a store of value on MultiversX.",
-    "status": "active",
+    "website": "https://mvxtrade.app/",
     "social": {
         "twitter": "https://x.com/MvXTradeApp"
-    }
+    },
+    "status": "active"
 }

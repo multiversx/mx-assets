@@ -2,37 +2,25 @@ name: Cleanup
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cleanup
+  cancel-in-progress: false
 
 jobs:
   cleanup:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout repository content
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
       - name: Setup Python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v5
         with:
-          python-version: 3.8
-      - name: Setup pip
-        uses: BSFishy/pip-action@v1
-        with:
-          packages: |
-            requests
-      - name: Execute cleanup script
-        run: |
-          python3 .github/cleanup.py
-      - name: Cleanup
-        run: |
-          git config user.name "GitHub Cleanup Bot"
-          git config user.email "<>"
-
-          STATUS=$(git status)
-          if [ $STATUS != "" ]
-          then
-            git add .
-            git commit -m "Cleanup"
-            git fetch origin master
-            git push origin HEAD:master
-          fi
+          python-version: "3.12"
+      - name: List folders that would be removed
+        run: python3 .github/cleanup.py --dry-run
