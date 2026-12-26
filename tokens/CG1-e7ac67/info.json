@@ -1,4 +1,7 @@
 {
   "description": "CalinPresedinte - token comunitar pe MultiversX.",
-  "status": "active"
+  "status": "active",
+  "social": {
+    "telegram": "https://t.me/CG1MultiversX"
+  }
 }
