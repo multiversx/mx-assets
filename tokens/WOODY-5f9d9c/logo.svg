@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs><clipPath id="badge"><circle cx="100" cy="100" r="94"/></clipPath></defs>
+  <g clip-path="url(#badge)">
+    <circle cx="100" cy="100" r="96" fill="#101e38"/>
+    <circle cx="100" cy="100" r="85" fill="#16355b"/>
+    <path d="M0 153 48 116 75 140 118 105 170 150 200 126V200H0Z" fill="#0c294d"/>
+    <path d="M18 200Q20 165 49 151L78 143 119 141Q161 150 181 200Z" fill="#080f22" stroke="#050c1b" stroke-width="3"/>
+    <path d="M29 200Q38 168 58 162L77 154 92 200Z" fill="#21314b"/>
+    <path d="M39 197Q44 174 60 167" fill="none" stroke="#14c9ee" stroke-width="3" stroke-linecap="round"/>
+    <path d="M135 152Q160 164 169 199H128Z" fill="#21314b"/>
+    <path d="M151 164Q163 179 167 196" fill="none" stroke="#14c9ee" stroke-width="3" stroke-linecap="round"/>
+    <!-- crest: flame-like swept feathers -->
+    <path d="M52 93Q34 89 21 102Q24 77 48 61L26 66Q39 43 70 40Q49 29 30 33Q59 13 96 30Q83 15 64 10Q103 7 125 36Q122 21 113 11Q148 25 153 57Q159 45 159 32Q177 62 151 97L109 115Z" fill="#d42b21" stroke="#10172c" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M28 92Q46 60 96 56Q61 51 35 62Q61 38 107 48Q76 26 44 31Q79 19 118 47Q102 24 83 15Q126 26 136 62Q137 39 123 22Q152 40 152 72L124 103 66 101Z" fill="#f65b21"/>
+    <path d="M45 51Q77 40 114 60Q91 37 66 30Q98 31 130 63Q116 32 99 23Q139 36 144 77L131 96 117 64Q78 48 45 51Z" fill="#ffb22b"/>
+    <path d="M34 79Q61 57 99 65L86 79Q61 69 34 79Z" fill="#ff8c26"/>
+    <path d="M40 95Q66 76 100 74L91 87Q61 87 40 95Z" fill="#ad1f29"/>
+    <!-- blue head and neck -->
+    <path d="M46 111Q39 91 61 74Q82 59 107 65Q126 71 138 61Q161 72 159 101Q161 126 143 142L143 168 122 185 88 180 66 160 63 144Q46 131 46 111Z" fill="#1457b7" stroke="#0b1c39" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M47 111Q46 88 70 78Q89 69 108 70L91 83 72 91 66 110 75 138 63 144Q47 130 47 111Z" fill="#168ee1"/>
+    <path d="M47 109 57 99 54 116 62 108 60 123 70 119 64 135 76 130 67 145Q48 132 47 109Z" fill="#25b8ee"/>
+    <path d="M109 65Q129 69 138 61Q153 69 158 85L145 80 132 89 120 90 107 80Z" fill="#227ee0"/>
+    <path d="M133 133Q147 126 157 114L143 145 142 168 122 185 100 181 109 154Z" fill="#103c87"/>
+    <!-- white face & breast -->
+    <path d="M68 103 82 96 100 101 116 110Q123 124 140 130L137 147Q127 159 127 182L116 189 99 182 91 166 75 154 79 143 66 144 70 136 59 136 65 127 56 127 63 118 56 116Z" fill="#fff1d6"/>
+    <path d="M64 127 74 130 69 139 80 137 77 148 93 164 100 181 116 189 126 182 122 173Q101 159 100 142L86 130 77 119Z" fill="#d5bba8"/>
+    <!-- far eye -->
+    <path d="M131 82Q139 73 148 78Q159 84 154 103Q149 115 135 109Q127 102 131 82Z" fill="#fff1d6" stroke="#10172c" stroke-width="3"/>
+    <ellipse cx="145" cy="94" rx="8" ry="12" fill="#3cab54"/>
+    <ellipse cx="146" cy="93" rx="4.7" ry="8.5" fill="#061727"/>
+    <circle cx="143.5" cy="89" r="2.6" fill="#fff"/>
+    <!-- near eye -->
+    <path d="M75 91Q78 76 96 76Q115 76 124 94Q128 108 115 116Q99 121 84 109Q75 101 75 91Z" fill="#fff6e5" stroke="#10172c" stroke-width="3.5"/>
+    <ellipse cx="102" cy="98" rx="12" ry="15" fill="#23994e" stroke="#103b3b" stroke-width="1.5"/>
+    <path d="M93 101Q101 110 111 101Q109 111 103 112Q96 113 93 101Z" fill="#9ce454"/>
+    <ellipse cx="103" cy="97" rx="6.8" ry="10" fill="#071829"/>
+    <circle cx="99" cy="91" r="3.6" fill="#fff"/>
+    <circle cx="107" cy="104" r="1.5" fill="#d9ffab"/>
+    <!-- confident brow -->
+    <path d="M70 87Q82 69 102 73Q117 76 126 93Q109 80 97 81Q82 79 70 87Z" fill="#08152b"/>
+    <path d="M131 84Q140 72 153 78L157 85Q144 80 131 84Z" fill="#08152b"/>
+    <!-- bright beak -->
+    <path d="M96 115Q111 106 124 105Q131 101 139 108L180 137Q158 141 132 138Q106 135 96 124Q92 120 96 115Z" fill="#f6a523" stroke="#10172c" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M96 118Q110 109 124 110Q133 104 139 111L177 135Q151 132 130 126Q110 124 96 118Z" fill="#ffd04a"/>
+    <path d="M96 122Q116 132 146 136L178 137Q154 142 130 138Q107 135 96 122Z" fill="#e67b16"/>
+    <path d="M98 120Q119 131 144 135L174 137" fill="none" stroke="#6d311f" stroke-width="1.7" stroke-linecap="round"/>
+    <ellipse cx="132" cy="114.5" rx="3.2" ry="2" transform="rotate(24 132 114.5)" fill="#7a3820"/>
+    <!-- jacket collar -->
+    <path d="M58 144 79 154 103 185 92 193 75 168 50 159Z" fill="#182941" stroke="#081329" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M50 159 75 168 91 188" fill="none" stroke="#1c9fcf" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M142 151 154 160 134 181 127 196 119 190 130 167Z" fill="#182941" stroke="#081329" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M151 160 133 178 127 190" fill="none" stroke="#1c9fcf" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#24c9ec" stroke-width="3"/>
+</svg>
